@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="clojure-calendar: A calendar service built with Clojure and PostgreSQL" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="clojure-calendar: Planned calendar service in Clojure and PostgreSQL, with only a skeleton so far" width="880"></p>
 
-<p align="center"><strong>A calendar service built with Clojure and PostgreSQL</strong></p>
+<p align="center"><strong>Planned calendar service in Clojure and PostgreSQL, with only a skeleton so far</strong></p>
 
 <p align="center"><a href="https://github.com/conao3/clojure-calendar/stargazers"><img src="https://img.shields.io/github/stars/conao3/clojure-calendar?style=flat" alt="GitHub stars"></a></p>
 
