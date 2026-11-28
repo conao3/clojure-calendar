@@ -1,4 +1,12 @@
-# clojure-calendar
+<p align="center"><img src="docs/assets/banner.png" alt="clojure-calendar: A calendar service built with Clojure and PostgreSQL" width="880"></p>
+
+<p align="center"><strong>A calendar service built with Clojure and PostgreSQL</strong></p>
+
+<p align="center"><a href="https://github.com/conao3/clojure-calendar/stargazers"><img src="https://img.shields.io/github/stars/conao3/clojure-calendar?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#getting-started">Getting Started</a> | <a href="#development">Development</a> | <a href="#building">Building</a> | <a href="#database">Database</a> | <a href="#license">License</a></p>
+
+<h1>clojure-calendar</h1>
 
 A Clojure-based calendar application with PostgreSQL backend.
 
